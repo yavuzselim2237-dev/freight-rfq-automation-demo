@@ -1,6 +1,8 @@
 # Freight RFQ Automation Demo — Deterministic Multi-Modal Pricing & Margin Guard Engine
 
 > **Portfolio Demonstration Notice**: All shippers, email addresses (`.example`), lane tariffs, transit estimates, and sample RFQs in this repository are **100% synthetic**. No real carrier APIs, live brokerage accounts, or customer data are connected or claimed.
+>
+> **License**: Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Yavuz Selim`).
 
 A production-grade, zero-dependency Python 3.11+ freight Request-for-Quote (RFQ) automation engine engineered for **strict `Decimal` multi-modal pricing**, **configurable carrier-floor & gross margin protection (`>= 25.00%`)**, **hazmat & cold-chain compliance gating**, **SHA-256 webhook idempotency (in-memory, atomic JSON, SQLite WAL)**, **adversarial prompt-injection & control-byte quarantine**, and **SHA-256 hash-chained audit logging**.
 
@@ -282,7 +284,6 @@ All numbers below are **real measured values** produced by running `python -B ex
 - **Synthetic Tariff Catalog**: Bundled tariffs cover 5 illustrative corridors (`ROTTERDAM-NEW_YORK`, `ANTWERP-MONTREAL`, `HAMBURG-SAVANNAH`, `ROTTERDAM-MUNICH`, `SHANGHAI-LOS_ANGELES`) in USD only; real-world deployments require contracted carrier rate cards, multi-currency FX conversion, and tariff effective dates.
 - **Single-Node Persistence**: `JsonFileIdempotencyStore` and `SQLiteIdempotencyStore` target single-host deployments; multi-region horizontal scaling requires a shared database (e.g., PostgreSQL) implementing the `IdempotencyStore` interface.
 - **Regex-Based Security Classifier**: Pattern matching blocks known prompt-injection signatures and control bytes deterministically, but does not replace perimeter WAF or authentication controls.
-- **License**: Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Yavuz Selim`).
 
 ---
 
@@ -293,3 +294,9 @@ All numbers below are **real measured values** produced by running `python -B ex
 - **Accessorial & Dimensional Rules**: Add liftgate, detention, chassis split, and pallet stackability checks.
 - **OpenAPI 3.1 Specification**: Export a machine-readable OpenAPI schema matching `/v1/rfq/evaluate`, `/v1/rfq/compare`, and `/v1/audit`.
 - **HMAC Webhook Signature Verification**: Add optional shared-secret `X-Signature-256` verification middleware in `api.py`.
+
+---
+
+## License
+
+Released under the [MIT License](LICENSE) (`Copyright (c) 2026 Yavuz Selim`).
