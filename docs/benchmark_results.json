@@ -1,0 +1,48 @@
+{
+  "audit_integrity": {
+    "events_recorded": 1000,
+    "hash_chain_verified": true
+  },
+  "benchmark_version": "1.0.0",
+  "duplicate_suppression_replay": {
+    "duplicates_suppressed": 500,
+    "sample_size": 500,
+    "throughput_rfqs_per_sec": 6285.0,
+    "total_seconds": 0.079555
+  },
+  "environment": {
+    "machine": "AMD64",
+    "os": "Windows 11",
+    "python_version": "3.12.10"
+  },
+  "executed_at_utc": "2026-12-27T18:55:49.118478+00:00",
+  "external_llm_cost_usd": "0.00",
+  "in_memory_with_comparison": {
+    "max_latency_ms": 1.1287,
+    "mean_latency_ms": 0.2484,
+    "p50_latency_ms": 0.2376,
+    "p95_latency_ms": 0.3791,
+    "p99_latency_ms": 0.5667,
+    "routing_distribution": {
+      "COMPLIANCE_HUMAN_REVIEW": 50,
+      "DRAFT_QUOTE_READY": 325,
+      "MARGIN_ESCALATION_HOLD": 75,
+      "REJECTED_INVALID": 25,
+      "SECURITY_QUARANTINE": 25
+    },
+    "throughput_rfqs_per_sec": 4013.05,
+    "total_seconds": 0.124593
+  },
+  "in_memory_without_comparison": {
+    "throughput_rfqs_per_sec": 5421.25,
+    "total_seconds": 0.09223
+  },
+  "sample_size": 500,
+  "sqlite_wal_persistence": {
+    "records_persisted": 500,
+    "sample_size": 500,
+    "throughput_rfqs_per_sec": 1670.22,
+    "total_seconds": 0.299361
+  },
+  "synthetic_dataset": true
+}
